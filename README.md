@@ -37,7 +37,7 @@ AI infrastructure and revenue engineering.
 | **AI infrastructure** | Serve private LLMs with workload isolation, monitoring and controlled scaling | vLLM, CUDA, Docker, Kubernetes, Cloudflare, CI/CD |
 | **AI agents** | Build agent orchestration, RAG, sandboxed execution and human approval gates | LangGraph, LangChain, LangSmith, Vercel AI SDK |
 | **Evaluation** | Check that agents do the task correctly across repeated runs, beyond passing tests | Agent evals, benchmarking, end-to-end verification, regression testing, LangSmith |
-| **Revenue engineering** | Automate lead scoring, routing, customer segmentation and CRM workflows | n8n, MongoDB, Clay, Firecrawl, Apify, APIs |
+| **Revenue engineering** | Build activation-point frameworks and weighted scoring rubrics, sanitize data, and automate lead routing, segmentation and CRM workflows | ML evals, n8n, MongoDB, Clay, Firecrawl, Apify, APIs |
 | **Languages** | Systems, agent and automation code | Python, Rust, TypeScript, Go, CUDA |
 
 ## Contributions, last 6 months
