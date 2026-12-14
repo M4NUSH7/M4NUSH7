@@ -3,14 +3,48 @@
 AI Engineer & RevOps Specialist in Kathmandu, Nepal. Private enterprise inference,
 AI infrastructure and revenue engineering.
 
-**Building:** [Teff](https://github.com/M4NUSH7/teff), a token-efficient coding agent for the terminal.
+## Projects
 
-**Worked with:** B. Braun, Docstribe, Nillion, Blackbox AI, Payoneer, Realty, Vaxon, Blanxer, RestroX, SF Batteries and Golchha Group.
+<table>
+<tr>
+<td width="25%" valign="top">
+<a href="https://www.manush.dev"><img src="assets/aegis.jpg" width="100%" alt="Aegis private LLM inference dashboard"></a>
+<p><b>Aegis</b><br>Private LLM inference on compute the organization controls, with workload isolation and monitoring.</p>
+<p><sub>vLLM · CUDA · Docker · Kubernetes · Cloudflare</sub></p>
+</td>
+<td width="25%" valign="top">
+<a href="https://www.manush.dev"><img src="assets/talos.jpg" width="100%" alt="Talos agent sandbox dashboard"></a>
+<p><b>Talos</b><br>Sandboxed agent execution on elastic compute for data-sensitive organizations.</p>
+<p><sub>Rust · Docker · Kubernetes</sub></p>
+</td>
+<td width="25%" valign="top">
+<a href="https://www.manush.dev"><img src="assets/companion.jpg" width="100%" alt="Companion persistent agent dashboard"></a>
+<p><b>Companion</b><br>Persistent agents with their own computers, long-term memory, routines and secure credentials.</p>
+<p><sub>LangGraph · Vercel AI SDK · Docker</sub></p>
+</td>
+<td width="25%" valign="top">
+<a href="https://github.com/M4NUSH7/teff"><img src="assets/teff.jpg" width="100%" alt="Teff coding agent running in a terminal"></a>
+<p><b><a href="https://github.com/M4NUSH7/teff">Teff</a></b><br>Token-efficient coding agent for the terminal, with cache-stable prompts and a code index.</p>
+<p><sub>Rust · tree-sitter</sub></p>
+</td>
+</tr>
+</table>
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=M4NUSH7&show_icons=true&hide_border=true&bg_color=00000000&title_color=7d7d7d&text_color=7d7d7d&icon_color=7d7d7d)
+## Technical ability
 
-![Contribution activity over the last month](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=M4NUSH7&area=true&hide_border=true&bg_color=00000000&color=7d7d7d&line=7d7d7d&point=7d7d7d&area_color=7d7d7d)
+| Area | What I do | Tools |
+|---|---|---|
+| **AI infrastructure** | Serve private LLMs with workload isolation, monitoring and controlled scaling | vLLM, CUDA, Docker, Kubernetes, Cloudflare, CI/CD |
+| **AI agents** | Build agent orchestration, RAG, sandboxed execution and human approval gates | LangGraph, LangChain, LangSmith, Vercel AI SDK |
+| **Revenue engineering** | Automate lead scoring, routing, customer segmentation and CRM workflows | n8n, MongoDB, Clay, Firecrawl, Apify, APIs |
+| **Languages** | Systems, agent and automation code | Python, Rust, TypeScript, Go, CUDA |
 
-- Site: [manush.dev](https://www.manush.dev)
-- Research notes: [manush.dev/research-application](https://www.manush.dev/research-application)
-- Contact: [manush.dev/contact](https://www.manush.dev/contact)
+## Contributions, last 6 months
+
+![Weekly GitHub contributions over the last six months](assets/contributions.svg)
+
+## Worked with
+
+B. Braun, Docstribe, Nillion, Blackbox AI, Payoneer, Realty, Vaxon, Blanxer, RestroX, SF Batteries and Golchha Group.
+
+[manush.dev](https://www.manush.dev) · [Research notes](https://www.manush.dev/research-application) · [Contact](https://www.manush.dev/contact)
