@@ -1,7 +1,7 @@
 # Manush Ghimire
 
-AI Engineer & RevOps Specialist in Kathmandu, Nepal. Private enterprise inference,
-AI infrastructure and revenue engineering.
+AI engineer, revenue engineer and AI researcher in Kathmandu, Nepal. I build the
+infrastructure that lets organizations own their AI.
 
 ## Projects
 
